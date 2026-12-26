@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@property --m-fondo { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-superficie { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-superficie-2 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-borde { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-texto { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-texto-suave { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-enlace { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-primario-suave { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-primario-suave { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-primario { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-primario { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-secundario { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-secundario { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-acento { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-acento { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-apoyo-1 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-apoyo-1 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-apoyo-2 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --m-sobre-apoyo-2 { syntax: "<color>"; inherits: true; initial-value: transparent; }
+
+@theme inline {
+  --color-pv-fondo: var(--m-fondo);
+  --color-pv-superficie: var(--m-superficie);
+  --color-pv-superficie-2: var(--m-superficie-2);
+  --color-pv-borde: var(--m-borde);
+  --color-pv-texto: var(--m-texto);
+  --color-pv-texto-suave: var(--m-texto-suave);
+  --color-pv-enlace: var(--m-enlace);
+  --color-pv-primario-suave: var(--m-primario-suave);
+  --color-pv-sobre-primario-suave: var(--m-sobre-primario-suave);
+  --color-pv-primario: var(--m-primario);
+  --color-pv-sobre-primario: var(--m-sobre-primario);
+  --color-pv-secundario: var(--m-secundario);
+  --color-pv-sobre-secundario: var(--m-sobre-secundario);
+  --color-pv-acento: var(--m-acento);
+  --color-pv-sobre-acento: var(--m-sobre-acento);
+  --color-pv-apoyo-1: var(--m-apoyo-1);
+  --color-pv-sobre-apoyo-1: var(--m-sobre-apoyo-1);
+  --color-pv-apoyo-2: var(--m-apoyo-2);
+  --color-pv-sobre-apoyo-2: var(--m-sobre-apoyo-2);
+}
+
+.lienzo {
+  transition:
+    --m-fondo 0.55s ease,
+    --m-superficie 0.55s ease,
+    --m-superficie-2 0.55s ease,
+    --m-borde 0.55s ease,
+    --m-texto 0.55s ease,
+    --m-texto-suave 0.55s ease,
+    --m-enlace 0.55s ease,
+    --m-primario-suave 0.55s ease,
+    --m-sobre-primario-suave 0.55s ease,
+    --m-primario 0.55s ease,
+    --m-sobre-primario 0.55s ease,
+    --m-secundario 0.55s ease,
+    --m-sobre-secundario 0.55s ease,
+    --m-acento 0.55s ease,
+    --m-sobre-acento 0.55s ease,
+    --m-apoyo-1 0.55s ease,
+    --m-sobre-apoyo-1 0.55s ease,
+    --m-apoyo-2 0.55s ease,
+    --m-sobre-apoyo-2 0.55s ease;
+}
+
+body {
+  background: #f4f4f5;
+  color: #18181b;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, [role="button"], select, summary { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid #18181b; outline-offset: 2px; }
+dialog::backdrop { background: rgb(9 9 11 / 0.55); backdrop-filter: blur(4px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, .lienzo { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
